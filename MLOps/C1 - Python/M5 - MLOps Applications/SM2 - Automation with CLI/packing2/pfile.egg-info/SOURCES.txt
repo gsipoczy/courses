@@ -1,0 +1,7 @@
+setup.py
+pfile/__init__.py
+pfile/printfile.py
+pfile.egg-info/PKG-INFO
+pfile.egg-info/SOURCES.txt
+pfile.egg-info/dependency_links.txt
+pfile.egg-info/top_level.txt

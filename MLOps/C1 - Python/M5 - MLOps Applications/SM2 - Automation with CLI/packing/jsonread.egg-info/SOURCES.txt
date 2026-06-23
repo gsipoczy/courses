@@ -1,0 +1,9 @@
+pyproject.toml
+setup.py
+jsonread/__init__.py
+jsonread/json_reader_click.py
+jsonread.egg-info/PKG-INFO
+jsonread.egg-info/SOURCES.txt
+jsonread.egg-info/dependency_links.txt
+jsonread.egg-info/requires.txt
+jsonread.egg-info/top_level.txt

@@ -1,0 +1,15 @@
+1. Log in to GitHub and create a repository
+
+2. On the local machine:
+
+- Check that there is no .git Folder, if yes,
+> rm -r ./.git 
+
+Then:
+
+> git init
+> git add --all
+> git commit -m "Message"
+> it remote add origin https://github.com/gsipoczy/courses.git
+> git branch -M main
+> git push -u origin main

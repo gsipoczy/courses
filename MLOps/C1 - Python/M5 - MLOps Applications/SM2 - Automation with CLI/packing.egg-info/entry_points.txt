@@ -1,0 +1,2 @@
+[console_scripts]
+packing = json_reader_click.main:main

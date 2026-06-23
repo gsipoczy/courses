@@ -1,0 +1,9 @@
+setup.py
+packing/__init__.py
+packing/json_reader_click.py
+packing.egg-info/PKG-INFO
+packing.egg-info/SOURCES.txt
+packing.egg-info/dependency_links.txt
+packing.egg-info/entry_points.txt
+packing.egg-info/requires.txt
+packing.egg-info/top_level.txt

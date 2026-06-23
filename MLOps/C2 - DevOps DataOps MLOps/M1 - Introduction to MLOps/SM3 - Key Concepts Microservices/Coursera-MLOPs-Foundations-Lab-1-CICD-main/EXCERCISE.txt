@@ -1,0 +1,17 @@
+Getting Started
+
+To get started, follow these steps:
+
+Source the virtual environment:
+
+source /home/coder/venv/bin/activate
+
+Run the following steps of the Makefile
+
+make lint
+
+make format
+
+make refactor
+
+make test
